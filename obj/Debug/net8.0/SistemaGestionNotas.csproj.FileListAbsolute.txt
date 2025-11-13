@@ -1,0 +1,14 @@
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\obj\Debug\net8.0\SistemaGestionNotas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\obj\Debug\net8.0\SistemaGestionNotas.AssemblyInfoInputs.cache
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\obj\Debug\net8.0\SistemaGestionNotas.AssemblyInfo.cs
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\obj\Debug\net8.0\SistemaGestionNotas.csproj.CoreCompileInputs.cache
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\bin\Debug\net8.0\SistemaGestionNotas.exe
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\bin\Debug\net8.0\SistemaGestionNotas.deps.json
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\bin\Debug\net8.0\SistemaGestionNotas.runtimeconfig.json
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\bin\Debug\net8.0\SistemaGestionNotas.dll
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\bin\Debug\net8.0\SistemaGestionNotas.pdb
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\obj\Debug\net8.0\SistemaGestionNotas.dll
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\obj\Debug\net8.0\refint\SistemaGestionNotas.dll
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\obj\Debug\net8.0\SistemaGestionNotas.pdb
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\obj\Debug\net8.0\SistemaGestionNotas.genruntimeconfig.cache
+C:\Users\drbm9\OneDrive\Escritorio\SistemaGestionNotas\obj\Debug\net8.0\ref\SistemaGestionNotas.dll
